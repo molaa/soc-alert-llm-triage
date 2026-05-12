@@ -1,0 +1,34 @@
+{
+  "AlertId": "sentinel-incident-2026-05-12-00318",
+  "AlertName": "Atypical travel followed by successful sign-in",
+  "Severity": "High",
+  "Status": "New",
+  "CreatedTimeUtc": "2026-05-12T06:22:51Z",
+  "Tactics": ["InitialAccess", "CredentialAccess"],
+  "Techniques": ["T1078.004", "T1110.003"],
+  "Description": "Twelve failed sign-ins for this account were followed within four minutes by a successful sign-in from an IP geolocated in a country with no prior history for this user. MFA was satisfied via SMS.",
+  "FailedSignInCount": 12,
+  "FailedSignInWindowStartUtc": "2026-05-12T06:17:02Z",
+  "SuccessfulSignInTimeUtc": "2026-05-12T06:21:14Z",
+  "SignInRiskLevel": "high",
+  "Entities": [
+    {
+      "Type": "Account",
+      "UserPrincipalName": "m.lefevre@contoso-banking.example",
+      "AadUserId": "9c3d2b71-4a8f-4e6e-bd2e-3b1c6a2d9af0",
+      "Role": "Treasury Operations"
+    },
+    {
+      "Type": "IP",
+      "Address": "45.83.221.118",
+      "Location": {"Country": "RU", "City": "Saint Petersburg"},
+      "ASN": "AS49505 Selectel"
+    },
+    {
+      "Type": "Host",
+      "HostName": "unknown-device",
+      "OSType": "Linux",
+      "UserAgent": "Mozilla/5.0 (X11; Linux x86_64) Gecko/20100101 Firefox/115.0"
+    }
+  ]
+}
